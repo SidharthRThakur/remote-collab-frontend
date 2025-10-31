@@ -1,0 +1,10 @@
+| Component                      | Purpose                 |
+| ------------------------------ | ----------------------- |
+| `App.jsx`                      | Routing base            |
+| `api.js`                       | Axios backend connector |
+| `pages/Login.jsx`              | Login form              |
+| `pages/Signup.jsx`             | Signup form             |
+| `pages/Dashboard.jsx`          | Shows user’s workspaces |
+| `components/WorkspaceList.jsx` | Lists workspaces        |
+| `main.jsx`                     | App entry point         |
+| `index.css`                    | Tailwind (already fine) |
